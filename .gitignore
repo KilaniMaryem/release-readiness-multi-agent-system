@@ -1,0 +1,31 @@
+# Local development instructions and planning artifacts
+AGENTS.md
+docs/PROGRESS.md
+docs/PROJECT_PLAN.md
+docs/TECHNICAL_REPORT.md
+docs/adr/
+
+# Local evaluation and session artifacts
+.deepeval/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local application data
+.data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and environment files
+.env
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
